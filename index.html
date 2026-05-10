@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LeoCafe</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="bg-black text-white overflow-x-hidden">
+
+  <!-- Blur -->
+  <div class="blur1"></div>
+  <div class="blur2"></div>
+
+  <!-- ========================= -->
+  <!-- NAVBAR -->
+  <!-- ========================= -->
+
+  <nav class="navbar">
+
+    <h1 class="logo">
+      LeoCafe
+    </h1>
+
+    <ul class="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#vibes">Vibes</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+
+    <button class="btn-order">
+      Order Now
+    </button>
+
+  </nav>
+
+  <!-- ========================= -->
+  <!-- HOME -->
+  <!-- ========================= -->
+
+  <section id="home" class="hero">
+
+    <div>
+
+      <p class="subtitle">
+        FUTURE COFFEE EXPERIENCE
+      </p>
+
+      <h1 class="hero-title">
+        Drink Coffee
+        <br>
+        Like A Gen Z
+      </h1>
+
+      <p class="hero-desc">
+        LeoCafe menghadirkan pengalaman nongkrong modern dengan konsep futuristic cafe,
+        interior aesthetic, dan minuman premium untuk generasi modern.
+      </p>
+
+      <div class="hero-button">
+
+        <button class="btn-primary">
+          Explore Menu
+        </button>
+
+        <button class="btn-secondary">
+          Watch Vibes
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- MENU -->
+  <!-- ========================= -->
+
+  <section id="menu" class="menu-section">
+
+    <div class="menu-header">
+
+      <h2>
+        Our Signature Menu
+      </h2>
+
+      <p>
+        Modern coffee specially crafted for Gen Z.
+      </p>
+
+    </div>
+
+    <div class="menu-grid">
+
+      <!-- Card 1 -->
+      <div class="card">
+
+        <img
+          src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=1200&auto=format&fit=crop"
+          class="card-img"
+        >
+
+        <div class="card-body">
+
+          <h3>
+            Cyber Latte
+          </h3>
+
+          <p>
+            Latte creamy dengan sentuhan modern aesthetic vibes.
+          </p>
+
+          <div class="price-row">
+
+            <span class="price cyan">
+              Rp 35K
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+
+        <img
+          src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?q=80&w=1200&auto=format&fit=crop"
+          class="card-img"
+        >
+
+        <div class="card-body">
+
+          <h3>
+            Galaxy Matcha
+          </h3>
+
+          <p>
+            Matcha premium dengan tampilan modern dan creamy texture.
+          </p>
+
+          <div class="price-row">
+
+            <span class="price pink">
+              Rp 40K
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+
+        <img
+          src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop"
+          class="card-img"
+        >
+
+        <div class="card-body">
+
+          <h3>
+            Moon Espresso
+          </h3>
+
+          <p>
+            Espresso premium untuk meningkatkan mood dan produktivitas.
+          </p>
+
+          <div class="price-row">
+
+            <span class="price yellow">
+              Rp 28K
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- ORDER -->
+  <!-- ========================= -->
+
+  <section id="order" class="max-w-5xl mx-auto px-6 pb-24">
+
+    <div class="bg-white/5 border border-white/10 rounded-[40px] p-10 md:p-16 backdrop-blur-2xl shadow-2xl">
+
+      <div class="text-center mb-12">
+
+        <h2 class="text-5xl font-black mb-4 text-cyan-400">
+          Order Your Favorite Drink
+        </h2>
+
+        <p class="text-gray-300 text-lg">
+          Isi form untuk melakukan pemesanan minuman.
+        </p>
+
+      </div>
+
+      <form id="orderForm" class="grid md:grid-cols-2 gap-6">
+
+        <!-- Nama -->
+        <input
+          type="text"
+          id="name"
+          placeholder="Nama"
+          class="bg-black/30 border border-white/10 rounded-2xl p-4 outline-none focus:border-cyan-400"
+        >
+
+        <!-- Pilihan Menu -->
+        <select
+          id="drink"
+          class="bg-black/30 border border-white/10 rounded-2xl p-4 outline-none focus:border-cyan-400"
+        >
+
+          <option value="">
+            Pilih Menu
+          </option>
+
+          <option>
+            Cyber Latte
+          </option>
+
+          <option>
+            Galaxy Matcha
+          </option>
+
+          <option>
+            Moon Espresso
+          </option>
+
+        </select>
+
+        <!-- Nomor Meja -->
+        <input
+          type="number"
+          id="table"
+          placeholder="Nomor Meja"
+          class="bg-black/30 border border-white/10 rounded-2xl p-4 outline-none focus:border-cyan-400"
+        >
+
+        <!-- Pembayaran -->
+        <select
+          id="payment"
+          class="bg-black/30 border border-white/10 rounded-2xl p-4 outline-none focus:border-cyan-400"
+        >
+
+          <option value="">
+            Pilih Pembayaran
+          </option>
+
+          <option>
+            QRIS
+          </option>
+
+          <option>
+            Cash
+          </option>
+
+          <option>
+            E-Wallet
+          </option>
+
+        </select>
+
+        <!-- Button -->
+        <button
+          type="submit"
+          class="md:col-span-2 bg-cyan-500 hover:bg-cyan-400 transition py-4 rounded-2xl text-black font-black text-lg"
+        >
+          Submit Order
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- ORDER HISTORY -->
+  <!-- ========================= -->
+
+  <section class="max-w-5xl mx-auto px-6 pb-24">
+
+    <div class="bg-white/5 border border-white/10 rounded-[40px] p-10 backdrop-blur-2xl">
+
+      <h2 class="text-4xl font-black text-cyan-400 mb-8 text-center">
+        Order History
+      </h2>
+
+      <div id="historyList" class="space-y-4">
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- VIBES -->
+  <!-- ========================= -->
+
+  <section id="vibes" class="py-28 px-6">
+
+    <div class="text-center mb-16">
+
+      <h2 class="text-6xl font-black text-cyan-400 mb-5">
+        LeoCafe Vibes
+      </h2>
+
+      <p class="text-gray-400 text-lg">
+        Interior modern dengan suasana aesthetic dan nyaman.
+      </p>
+
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+
+      <img
+        src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1200&auto=format&fit=crop"
+        class="w-full h-[500px] object-cover rounded-[35px]"
+      >
+
+      <img
+        src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=1200&auto=format&fit=crop"
+        class="w-full h-[500px] object-cover rounded-[35px]"
+      >
+
+      <img
+        src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop"
+        class="w-full h-[500px] object-cover rounded-[35px]"
+      >
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- ABOUT -->
+  <!-- ========================= -->
+
+  <section id="about" class="about-section">
+
+    <div class="about-box">
+
+      <img
+        src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=1200&auto=format&fit=crop"
+        class="w-full h-[350px] object-cover rounded-[30px] mb-12"
+      >
+
+      <h2>
+        Why LeoCafe
+      </h2>
+
+      <p>
+        LeoCafe menghadirkan pengalaman nongkrong modern dengan desain futuristik,
+        suasana nyaman, dan minuman premium berkualitas tinggi.
+      </p>
+
+      <div class="about-grid">
+
+        <div class="about-card">
+
+          <h3>
+            Futuristic
+          </h3>
+
+          <p>
+            Interior modern dengan konsep cyber aesthetic.
+          </p>
+
+        </div>
+
+        <div class="about-card">
+
+          <h3>
+            Aesthetic
+          </h3>
+
+          <p>
+            Tempat nyaman untuk bersantai dan membuat konten.
+          </p>
+
+        </div>
+
+        <div class="about-card">
+
+          <h3>
+            Premium
+          </h3>
+
+          <p>
+            Menggunakan bahan berkualitas dengan cita rasa premium.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
